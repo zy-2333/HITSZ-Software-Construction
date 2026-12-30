@@ -1,0 +1,14 @@
+* text=auto
+*.sh text eol=lf
+*.patch text eol=lf
+*.pl text eol=lf
+*.py text eol=lf
+Makefile text eol=lf
+grade-lab-* text eol=lf
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.jpg binary
+*.png binary
+*.webp binary
+*.wav binary

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="color_overlay_top">#8A040A18</color>
+    <color name="color_overlay_bottom">#D9112038</color>
+
+    <color name="color_panel_top">#B01B2E4D</color>
+    <color name="color_panel_bottom">#A013223A</color>
+    <color name="color_panel_stroke">#6676B2FF</color>
+
+    <color name="color_text_primary">#F4F8FF</color>
+    <color name="color_text_secondary">#B8C8E6</color>
+    <color name="color_text_hint">#8CA0C0</color>
+    
+    <!-- 确保文本对比度符合WCAG AA标准 -->
+    <color name="color_text_primary_high_contrast">#FFFFFF</color>
+    <color name="color_text_secondary_high_contrast">#D1E0F5</color>
+
+    <color name="color_input_bg">#AA101A2B</color>
+    <color name="color_input_stroke">#4A7DB8F2</color>
+
+    <color name="color_switch_track">#6684A7D9</color>
+    <color name="color_switch_thumb">#FFE9F3FF</color>
+
+    <color name="color_easy_start">#3FAF63</color>
+    <color name="color_easy_end">#2D854A</color>
+    <color name="color_normal_start">#2A94E6</color>
+    <color name="color_normal_end">#1D6FB2</color>
+    <color name="color_hard_start">#E35C56</color>
+    <color name="color_hard_end">#B34240</color>
+    <color name="color_cancel_start">#7C8AA7</color>
+    <color name="color_cancel_end">#5D6982</color>
+
+    <color name="color_button_stroke">#80E6F1FF</color>
+    <color name="color_ripple">#40FFFFFF</color>
+
+    <color name="color_status_idle">#C8D7EE</color>
+    <color name="color_status_waiting">#8FD3FF</color>
+    <color name="color_status_ready">#8DF0B0</color>
+    <color name="color_status_error">#FFB3A8</color>
+
+    <color name="color_chip_bg">#66365A88</color>
+    <color name="color_chip_stroke">#66A7CEFF</color>
+    
+    <!-- UI/UX Pro Max 推荐的游戏配色 -->
+    <color name="color_gaming_primary">#7C3AED</color>
+    <color name="color_gaming_primary_dark">#5B21B6</color>
+    <color name="color_gaming_secondary">#A78BFA</color>
+    <color name="color_gaming_accent">#F43F5E</color>
+    <color name="color_gaming_background">#0F0F23</color>
+</resources>
